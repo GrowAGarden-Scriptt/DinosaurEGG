@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/GrowAGarden-Scriptt/Darkspawn/refs/heads/main/PetSPAWNER"))()
